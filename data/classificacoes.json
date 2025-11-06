@@ -206,29 +206,25 @@
     ],
 
     "marcadores": [
-      { "jogador": "Viktor Gyökeres", "equipa": "Sporting CP", "golos": 32 },
-      { "jogador": "Taremi", "equipa": "FC Porto", "golos": 21 },
-      { "jogador": "Di María", "equipa": "Benfica", "golos": 18 },
-      { "jogador": "João Mário", "equipa": "Benfica", "golos": 15 },
+      { "jogador": "Luiz Suarez", "equipa": "Sporting CP", "golos": 32 },
+      { "jogador": "Fotis Ioannidis", "equipa": "Sporting CP", "golos": 21 },
+      { "jogador": "Pavlidis", "equipa": "Benfica", "golos": 18 },
+      { "jogador": "Richard Rios", "equipa": "Benfica", "golos": 15 },
       { "jogador": "Banza", "equipa": "SC Braga", "golos": 14 },
-      { "jogador": "Gyökeres", "equipa": "Sporting CP", "golos": 14 },
-      { "jogador": "Pedro Gonçalves", "equipa": "Sporting CP", "golos": 12 },
+      { "jogador": "Trincão", "equipa": "Sporting CP", "golos": 14 },
+      { "jogador": "Pote", "equipa": "Sporting CP", "golos": 12 },
       { "jogador": "Evanilson", "equipa": "FC Porto", "golos": 11 },
       { "jogador": "Ricardo Horta", "equipa": "SC Braga", "golos": 10 },
       { "jogador": "Rafa", "equipa": "Benfica", "golos": 9 }
     ],
 
     "assistencias": [
-      {
-        "jogador": "Pedro Gonçalves",
-        "equipa": "Sporting CP",
-        "assistencias": 18
-      },
-      { "jogador": "Galeno", "equipa": "FC Porto", "assistencias": 14 },
+      { "jogador": "Trincão", "equipa": "Sporting CP", "assistencias": 30 },
+      {"jogador": "Pote", "equipa": "Sporting CP", "assistencias": 18},
+      { "jogador": "Geovany Quenda", "equipa": "FC Porto", "assistencias": 14 },
       { "jogador": "Rafa", "equipa": "Benfica", "assistencias": 13 },
       { "jogador": "Morita", "equipa": "Sporting CP", "assistencias": 11 },
       { "jogador": "Ricardo Horta", "equipa": "SC Braga", "assistencias": 10 },
-      { "jogador": "Trincão", "equipa": "Sporting CP", "assistencias": 9 },
       { "jogador": "Pepê", "equipa": "FC Porto", "assistencias": 8 },
       { "jogador": "Otávio", "equipa": "FC Porto", "assistencias": 7 },
       { "jogador": "João Neves", "equipa": "Benfica", "assistencias": 6 },

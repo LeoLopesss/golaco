@@ -1,5 +1,5 @@
 // screens/LoginScreen.js
-// Ecrã de Login — agora responsivo ao teclado (KeyboardAvoidingView + ScrollView)
+// Ecrã de Login — responsivo ao teclado (KeyboardAvoidingView + ScrollView)
 
 import React, { useRef, useState } from "react";
 import {
@@ -9,13 +9,13 @@ import {
   TextInput,
   Alert,
   KeyboardAvoidingView,
-  Platform,
+  Platform,               // ⚠️ IMPORTA Platform AQUI
   ScrollView,
   TouchableWithoutFeedback,
   Keyboard,
 } from "react-native";
 
-// ⚠️ Mantive o teu caminho exatamente como escreveste
+// Estilos
 import styles from "./estilosScreens/estiloslogin";
 
 // Utilizadores de teste (JSON local)
@@ -25,12 +25,13 @@ export default function LoginScreen({ onLogin }) {
   // Estados dos inputs
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
-  // Para focar a password quando carregas "next" no teclado do username
+
+  // Ref para focar a password quando carregas "next" no teclado do username
   const passwordRef = useRef(null);
 
   // Validação simples com JSON local
   const handleLogin = () => {
-    const u = username.trim();
+    const u = username.trim(); 
     const p = password;
 
     if (!u || !p) {
@@ -44,24 +45,24 @@ export default function LoginScreen({ onLogin }) {
 
     if (isValid) {
       Alert.alert("Sucesso", "Login efetuado com sucesso!");
-      onLogin();
+      onLogin(); // chama a função recebida do App.js
     } else {
       Alert.alert("Erro", "Credenciais inválidas. Tenta novamente.");
     }
   };
 
   return (
-    // Empurra o conteúdo quando o teclado abre (iOS: padding, Android: height)
+    // Empurra o conteúdo quando o teclado abre
     <KeyboardAvoidingView
       style={{ flex: 1 }}
-      behavior={Platform.OS === "ios" ? "padding" : "height"}
+      behavior={Platform.OS === "ios" ? "padding" : "height"} // ⚠️ USO DO Platform
       keyboardVerticalOffset={0}
     >
       {/* Tocar fora fecha o teclado */}
       <TouchableWithoutFeedback onPress={Keyboard.dismiss} accessible={false}>
         {/* Scroll permite caber em ecrãs pequenos e com teclado aberto */}
         <ScrollView
-          contentContainerStyle={styles.container} // usa flexGrow no estilo
+          contentContainerStyle={styles.container}
           keyboardShouldPersistTaps="handled"
         >
           <Text style={styles.titulo}>GOLAÇO</Text>
@@ -93,6 +94,7 @@ export default function LoginScreen({ onLogin }) {
             onSubmitEditing={handleLogin}
           />
 
+          {/* Botão Entrar */}
           <View style={styles.btnWrap}>
             <Button title="Entrar" onPress={handleLogin} />
           </View>

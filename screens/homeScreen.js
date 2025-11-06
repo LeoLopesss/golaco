@@ -18,7 +18,7 @@ import styles from "./estilosScreens/estilosHome";
 // JSON local com notícias
 import noticias from "../data/noticias.json";
 
-// 🔹 Mapa das imagens de notícias – faz a ponte entre a string do JSON
+// Mapa das imagens de notícias – faz a ponte entre a string do JSON
 // (campo "imagem") e o ficheiro real dentro de /assets/noticias.
 const IMAGENS_NOTICIAS = {
   // vem do JSON: "imagem": "sporting_campeao"
@@ -32,10 +32,10 @@ const IMAGENS_NOTICIAS = {
 const IMAGEM_DEFAULT = require("../assets/noticias/festa_sporting.jpg");
 
 export default function HomeScreen({ navigation }) {
-  // Como desenhar cada item (notícia) na FlatList
+  // Função que desenha cada item da FlatList (cada notícia)
   const renderNoticia = ({ item }) => {
-    // Escolhe a imagem correspondente à chave que vem do JSON.
-    // Ex.: item.imagem === "sporting_campeao"
+    
+    // usamos item.imagem (string do JSON) para escolher o require certo
     const imgSource = IMAGENS_NOTICIAS[item.imagem] || IMAGEM_DEFAULT;
 
     return (

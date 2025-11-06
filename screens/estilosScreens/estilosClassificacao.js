@@ -1,136 +1,144 @@
-// screens/EstilosScreens/estilosClassificacao.js
+// screens/estilosScreens/estilosClassificacao.js
 import { StyleSheet } from "react-native";
-import { COLORS, SPACING } from "../../Base";
+import { COLORS, SPACING, RADIUS } from "../../Base";
 
 export default StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: COLORS.bg,
-    padding: SPACING.md
-  },
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.bg,
+    padding: SPACING.md,
+  },
 
-  titulo: {
-    fontSize: 20,
-    fontWeight: "700",
-    marginBottom: SPACING.md,
-    color: COLORS.text,
-    textAlign: "center"
-  },
+  // ---------- TÍTULO ----------
+  titulo: {
+    fontSize: 22,
+    fontWeight: "700",
+    textAlign: "center",
+    color: COLORS.text,
+    marginBottom: SPACING.md,
+  },
 
-  // ---------- TABS NO TOPO ----------
+  // ---------- TABS (Classificação / Marcadores / Assistências) ----------
+  tabsContainer: {
+    flexDirection: "row",
+    backgroundColor: COLORS.subtle,
+    borderRadius: 999,
+    padding: 4,
+    marginBottom: SPACING.md,
+  },
+  tabButton: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 8,
+    borderRadius: 999,
+  },
+  tabButtonAtivo: {
+    backgroundColor: COLORS.card,
+  },
+  tabText: {
+    fontSize: 13,
+    fontWeight: "600",
+    color: COLORS.textMuted,
+  },
+  tabTextAtivo: {
+    color: COLORS.text,
+  },
 
-  tabsContainer: {
-    flexDirection: "row",
-    backgroundColor: COLORS.subtle,
-    borderRadius: 999,
-    padding: 4,
-    marginBottom: SPACING.sm
-  },
+  // ---------- CABEÇALHO DA TABELA ----------
+  headerRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: COLORS.subtle,
+    paddingVertical: 6, // <-- ⬇️ Reduzido
+    paddingHorizontal: 10,
+    borderRadius: RADIUS.md,
+    marginBottom: 6,
+  },
 
-  tabButton: {
-    flex: 1,
-    paddingVertical: 6,
-    borderRadius: 999,
-    alignItems: "center",
-    justifyContent: "center"
-  },
+  // ---------- LINHAS DA CLASSIFICAÇÃO ----------
+  dataRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 10, 
+    paddingHorizontal: 10,
+    borderRadius: RADIUS.md,
+    marginBottom: 4,
+  },
 
-  tabButtonAtiva: {
-    backgroundColor: "#0057b7"
-  },
+  // célula base
+  cell: {
+    fontSize: 13,
+    color: COLORS.text,
+  },
 
-  tabTexto: {
-    fontSize: 13,
-    fontWeight: "500",
-    color: COLORS.text
-  },
+  // coluna da posição
+  colPos: {
+    width: 26,
+    textAlign: "center",
+    fontWeight: "700",
+  },
 
-  tabTextoAtivo: {
-    color: "#ffffff",
-    fontWeight: "700"
-  },
+  // --- 🌟 MUDANÇAS AQUI 🌟 ---
+  // Este é o "espaço" reservado para o logo (existe sempre)
+  logoContainer: {
+    width: 26,
+    height: 26,
+    marginHorizontal: 6,
+    // Centra a imagem (caso ela seja mais pequena)
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  // Esta é a imagem (só aparece se existir)
+  logo: {
+    width: "100%",  // Ocupa o container
+    height: "100%", // Ocupa o container
+  },
+  // --- 🌟 FIM DAS MUDANÇAS 🌟 ---
 
-  // ---------- HEADER & LINHAS ----------
+  // nome da equipa
+  colTeam: {
+    fontWeight: "600",
+  },
 
-  headerRow: {
-    flexDirection: "row",
-    backgroundColor: COLORS.subtle,
-    paddingVertical: 8,
-    paddingHorizontal: 8,
-    borderRadius: 8,
-    marginBottom: 6,
-    alignItems: "center"
-  },
+  // colunas numéricas (PJ, V, E, D, GM:GS)
+  colNum: {
+    width: 40,
+    textAlign: "center",
+  },
 
-  dataRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    paddingVertical: 10,
-    paddingHorizontal: 8,
-    borderRadius: 8,
-    marginBottom: 6
-  },
+  // coluna dos pontos
+  colNumPts: {
+    width: 44,
+    textAlign: "center",
+    fontWeight: "800",
+  },
 
-  // linhas simples (marcadores / assistências)
-  dataRowSimple: {
-    flexDirection: "row",
-    alignItems: "center",
-    paddingVertical: 10,
-    paddingHorizontal: 8,
-    borderRadius: 8,
-    marginBottom: 6,
-    backgroundColor: COLORS.card
-  },
+  // ---------- LISTAS SIMPLES (Marcadores / Assistências) ----------
+  rowSimple: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 10,
+    paddingHorizontal: 10,
+    backgroundColor: COLORS.card,
+    borderRadius: RADIUS.md,
+    marginBottom: 4,
+  },
+  playerName: {
+    fontSize: 14,
+    fontWeight: "600",
+    color: COLORS.text,
+  },
+  playerClub: {
+    fontSize: 12,
+    color: COLORS.textMuted,
+  },
 
-  cell: {
-    fontSize: 13,
-    color: COLORS.text
-  },
-
-  colPos: {
-    width: 26,
-    textAlign: "center",
-    fontWeight: "700"
-  },
-
-  colTeam: {
-    flex: 1,
-    marginLeft: 4,
-    fontWeight: "600"
-  },
-
-  colNum: {
-    width: 40,
-    textAlign: "center"
-  },
-
-  colNumPts: {
-    width: 46,
-    textAlign: "center",
-    fontWeight: "800"
-  },
-
-  logoClube: {
-    width: 28,
-    height: 28,
-    marginHorizontal: 4
-  },
-
-  // ---------- TEXTO JOGADORES (marcadores / assistências) ----------
-
-  playerInfo: {
-    flex: 1,
-    marginLeft: 4
-  },
-
-  playerName: {
-    fontSize: 14,
-    fontWeight: "600",
-    color: COLORS.text
-  },
-
-  playerTeam: {
-    fontSize: 12,
-    color: COLORS.textMuted
-  }
+  // ---------- MENSAGENS ----------
+  msg: {
+    marginTop: 12,
+    textAlign: "center",
+    color: COLORS.textMuted,
+    fontSize: 13,
+  },
 });

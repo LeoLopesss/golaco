@@ -47,9 +47,7 @@ export default function ClassificacaoScreen({ route }) {
   const ligaId = route?.params?.id;
 
   // Procurar a liga no JSON (se não encontrar, usa a primeira como fallback)
-  const ligaObj =
-    ligas.find((l) => l.id === ligaId) ||
-    ligas[0]; // fallback para não rebentar a app
+  const ligaObj = ligas.find((l) => l.id === ligaId) || ligas[0];
 
   const { liga, epoca, classificacao, marcadores = [], assistencias = [] } =
     ligaObj;
@@ -70,11 +68,13 @@ export default function ClassificacaoScreen({ route }) {
       >
         <Text style={[styles.cell, styles.colPos]}>{item.pos}</Text>
 
-        {logo && (
-          <Image source={logo} style={styles.logo} resizeMode="contain" />
-        )}
+        <View style={styles.logoContainer}>
+          {logo && (
+            <Image source={logo} style={styles.logo} resizeMode="contain" />
+          )}
+        </View>
 
-        <Text style={[styles.cell, styles.colTeam]}>{item.equipa}</Text>
+        
 
         <Text style={[styles.cell, styles.colNum]}>{item.pj}</Text>
         <Text style={[styles.cell, styles.colNum]}>{item.v}</Text>
@@ -116,7 +116,7 @@ export default function ClassificacaoScreen({ route }) {
     <View style={styles.container}>
       {/* Título da liga baseado no JSON */}
       <Text style={styles.titulo}>
-        Classificação - {liga} {"\n"}
+        {liga} {"\n"}
         {epoca}
       </Text>
 

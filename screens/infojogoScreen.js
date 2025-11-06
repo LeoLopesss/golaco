@@ -1,18 +1,20 @@
 // screens/infojogoScreen.js
-// Detalhes de um jogo (ao estilo Flashscore):
+// Mostra os detalhes de um jogo (resultado, estatísticas, eventos e informação extra)
 
 import React from "react";
 import { View, Text, ScrollView } from "react-native";
-
 import styles from "./estilosScreens/estilosinfoJogos";
-
-// JSON com detalhes extra de alguns jogos
-import jogosDetalhes from "../data/jogosDetalhes.json";
+import jogosDetalhes from "../data/jogosDetalhes.json"; // ficheiro com info detalhada de alguns jogos
 
 export default function InfoJogoScreen({ route }) {
-  // O jogo vem do navigate("InfoJogo", { jogo: item })
+  // O parâmetro "route" vem do React Navigation
+  // Quando no outro ecrã (JogosScreen) fazemos:
+  // navigation.navigate("InfoJogo", { jogo: item })
+  // esse objeto "jogo" chega aqui dentro de route.params
   const { jogo } = route.params || {};
 
+  // Se por algum motivo o jogo não for recebido (erro de navegação)
+  // mostramos uma mensagem simples de erro
   if (!jogo) {
     return (
       <View style={styles.container}>
@@ -21,27 +23,34 @@ export default function InfoJogoScreen({ route }) {
     );
   }
 
-  // Procurar detalhes no JSON pelo id do jogo
+  // Aqui procuramos no ficheiro jogosDetalhes.json o jogo que tenha o mesmo id
+  // Exemplo: se jogo.id = 5, procuramos o objeto com "jogoId": 5
   const detalhes = jogosDetalhes.find((j) => j.jogoId === jogo.id);
 
+  // Se o jogo não tiver detalhes no JSON, cria objetos vazios
+  // para evitar erros e permitir que o ecrã carregue normalmente
   const d = detalhes || {};
-  const partes = d.partes || [];
-  const stats = d.stats || {};
-  const info = d.infoJogo || {};
+  const partes = d.partes || [];   // partes do jogo (1ª parte, 2ª parte…)
+  const stats = d.stats || {};     // estatísticas
+  const info = d.infoJogo || {};   // informações extra (árbitro, local, etc.)
 
+  // A partir daqui é só mostrar tudo no ecrã com base nesses dados
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.scroll}>
-      {/* TOPO: Liga + data/hora */}
+      
+      {/* Título do jogo: Liga + data */}
       <Text style={styles.ligaLinha}>
-        {jogo.liga || "Jogo"} • {d.dataHoraTexto || jogo.data}
+        {jogo.liga || "Jogo"} • {d.dataHoraTexto || jogo.data} {/* jogo vai buscar os dados do route.params este que vai buscar ao json*/}
       </Text>
 
-      {/* Cabeçalho principal: equipas + resultado */}
+      {/*  Cabeçalho com equipas e resultado */}
       <View style={styles.headerScore}>
+        {/* Equipa da casa */}
         <View style={styles.teamCol}>
           <Text style={styles.teamNome}>{jogo.equipaCasa}</Text>
         </View>
 
+        {/* Resultado + estado (ex: TERMINADO) */}
         <View style={styles.scoreCol}>
           <Text style={styles.scoreText}>
             {jogo.golosCasa} - {jogo.golosFora}
@@ -49,6 +58,7 @@ export default function InfoJogoScreen({ route }) {
           <Text style={styles.estadoText}>{d.estado || "TERMINADO"}</Text>
         </View>
 
+        {/* Equipa visitante */}
         <View style={styles.teamCol}>
           <Text style={[styles.teamNome, styles.teamDireita]}>
             {jogo.equipaFora}
@@ -56,11 +66,12 @@ export default function InfoJogoScreen({ route }) {
         </View>
       </View>
 
-      {/* ====================== PARTES / EVENTOS ====================== */}
+      {/*  PARTES / EVENTOS (ex: 1ª parte, 2ª parte) */}
       {partes.length > 0 && (
         <View style={styles.caixa}>
           {partes.map((parte, idx) => (
             <View key={idx} style={styles.parteBloco}>
+              {/* Cabeçalho da parte */}
               <View style={styles.parteHeader}>
                 <Text style={styles.parteTitulo}>{parte.nome}</Text>
                 <Text style={styles.parteResultado}>
@@ -68,6 +79,7 @@ export default function InfoJogoScreen({ route }) {
                 </Text>
               </View>
 
+              {/* Lista de eventos dessa parte */}
               {parte.eventos.map((linha, i) => (
                 <Text key={i} style={styles.parteEvento}>
                   {linha}
@@ -78,27 +90,17 @@ export default function InfoJogoScreen({ route }) {
         </View>
       )}
 
-      {/* ====================== ESTATÍSTICAS ====================== */}
+      {/* ESTATÍSTICAS (xG, posse, remates...) */}
       {stats && (
         <View style={styles.caixa}>
           <Text style={styles.caixaTitulo}>Estatísticas</Text>
 
-          {/* xG */}
+          {/* Golos esperados (xG) */}
           <View style={styles.statLinha}>
             <Text style={styles.statValor}>{stats.xgCasa ?? "-"}</Text>
             <View style={styles.statBarWrapper}>
-              <View
-                style={[
-                  styles.statBarCasa,
-                  { flex: (stats.xgCasa || 0.01) },
-                ]}
-              />
-              <View
-                style={[
-                  styles.statBarFora,
-                  { flex: (stats.xgFora || 0.01) },
-                ]}
-              />
+              <View style={[styles.statBarCasa, { flex: (stats.xgCasa || 0.01) }]} />
+              <View style={[styles.statBarFora, { flex: (stats.xgFora || 0.01) }]} />
             </View>
             <Text style={styles.statValor}>{stats.xgFora ?? "-"}</Text>
           </View>
@@ -108,18 +110,8 @@ export default function InfoJogoScreen({ route }) {
           <View style={styles.statLinha}>
             <Text style={styles.statValor}>{stats.posseCasa ?? "-"}</Text>
             <View style={styles.statBarWrapper}>
-              <View
-                style={[
-                  styles.statBarCasa,
-                  { flex: (stats.posseCasa || 0.01) },
-                ]}
-              />
-              <View
-                style={[
-                  styles.statBarFora,
-                  { flex: (stats.posseFora || 0.01) },
-                ]}
-              />
+              <View style={[styles.statBarCasa, { flex: (stats.posseCasa || 0.01) }]} />
+              <View style={[styles.statBarFora, { flex: (stats.posseFora || 0.01) }]} />
             </View>
             <Text style={styles.statValor}>{stats.posseFora ?? "-"}</Text>
           </View>
@@ -129,18 +121,8 @@ export default function InfoJogoScreen({ route }) {
           <View style={styles.statLinha}>
             <Text style={styles.statValor}>{stats.rematesCasa ?? "-"}</Text>
             <View style={styles.statBarWrapper}>
-              <View
-                style={[
-                  styles.statBarCasa,
-                  { flex: (stats.rematesCasa || 0.01) },
-                ]}
-              />
-              <View
-                style={[
-                  styles.statBarFora,
-                  { flex: (stats.rematesFora || 0.01) },
-                ]}
-              />
+              <View style={[styles.statBarCasa, { flex: (stats.rematesCasa || 0.01) }]} />
+              <View style={[styles.statBarFora, { flex: (stats.rematesFora || 0.01) }]} />
             </View>
             <Text style={styles.statValor}>{stats.rematesFora ?? "-"}</Text>
           </View>
@@ -148,7 +130,7 @@ export default function InfoJogoScreen({ route }) {
         </View>
       )}
 
-      {/* ====================== INFORMAÇÃO DO JOGO ====================== */}
+      {/* INFORMAÇÕES DO JOGO (árbitro, local, TV, etc.) */}
       {info && (
         <View style={styles.caixa}>
           <Text style={styles.caixaTitulo}>Informação do jogo</Text>
