@@ -1,0 +1,6 @@
+[
+  { "id": 201, "pais": "Portugal",   "nome": "Primeira Liga",   "temporada": "2025/26" },
+  { "id": 301, "pais": "Espanha",    "nome": "La Liga",         "temporada": "2025/26" },
+  { "id": 401, "pais": "Inglaterra", "nome": "Premier League",  "temporada": "2025/26" },
+  { "id": 501, "pais": "Itália",     "nome": "Serie A",         "temporada": "2025/26" }
+]

@@ -1,0 +1,625 @@
+[
+  {
+    "id": 201,
+    "liga": "Liga Portugal",
+    "pais": "Portugal",
+    "epoca": "2025/26",
+    "classificacao": [
+      {
+        "pos": 1,
+        "equipa": "Sporting CP",
+        "pj": 34,
+        "v": 30,
+        "e": 3,
+        "d": 1,
+        "gm": 90,
+        "gs": 7,
+        "pts": 93
+      },
+      {
+        "pos": 2,
+        "equipa": "FC Porto",
+        "pj": 34,
+        "v": 24,
+        "e": 6,
+        "d": 4,
+        "gm": 70,
+        "gs": 28,
+        "pts": 78
+      },
+      {
+        "pos": 3,
+        "equipa": "Benfica",
+        "pj": 34,
+        "v": 23,
+        "e": 7,
+        "d": 4,
+        "gm": 69,
+        "gs": 33,
+        "pts": 76
+      },
+      {
+        "pos": 4,
+        "equipa": "Alverca",
+        "pj": 34,
+        "v": 20,
+        "e": 7,
+        "d": 7,
+        "gm": 61,
+        "gs": 40,
+        "pts": 67
+      },
+      {
+        "pos": 5,
+        "equipa": "Vitória SC",
+        "pj": 34,
+        "v": 16,
+        "e": 8,
+        "d": 10,
+        "gm": 47,
+        "gs": 39,
+        "pts": 56
+      },
+      {
+        "pos": 6,
+        "equipa": "Famalicão",
+        "pj": 34,
+        "v": 14,
+        "e": 8,
+        "d": 12,
+        "gm": 45,
+        "gs": 44,
+        "pts": 50
+      },
+      {
+        "pos": 7,
+        "equipa": "Casa Pia AC",
+        "pj": 34,
+        "v": 13,
+        "e": 9,
+        "d": 12,
+        "gm": 39,
+        "gs": 41,
+        "pts": 48
+      },
+      {
+        "pos": 8,
+        "equipa": "Moreirense",
+        "pj": 34,
+        "v": 12,
+        "e": 9,
+        "d": 13,
+        "gm": 43,
+        "gs": 45,
+        "pts": 45
+      },
+      {
+        "pos": 9,
+        "equipa": "Arouca",
+        "pj": 34,
+        "v": 11,
+        "e": 10,
+        "d": 13,
+        "gm": 38,
+        "gs": 44,
+        "pts": 43
+      },
+      {
+        "pos": 10,
+        "equipa": "Gil Vicente",
+        "pj": 34,
+        "v": 10,
+        "e": 12,
+        "d": 12,
+        "gm": 36,
+        "gs": 40,
+        "pts": 42
+      },
+      {
+        "pos": 11,
+        "equipa": "SC Braga",
+        "pj": 34,
+        "v": 10,
+        "e": 9,
+        "d": 15,
+        "gm": 34,
+        "gs": 47,
+        "pts": 39
+      },
+      {
+        "pos": 12,
+        "equipa": "Rio Ave",
+        "pj": 34,
+        "v": 9,
+        "e": 10,
+        "d": 15,
+        "gm": 32,
+        "gs": 46,
+        "pts": 37
+      },
+      {
+        "pos": 13,
+        "equipa": "Boavista",
+        "pj": 34,
+        "v": 9,
+        "e": 9,
+        "d": 16,
+        "gm": 33,
+        "gs": 51,
+        "pts": 36
+      },
+      {
+        "pos": 14,
+        "equipa": "Portimonense",
+        "pj": 34,
+        "v": 8,
+        "e": 9,
+        "d": 17,
+        "gm": 31,
+        "gs": 52,
+        "pts": 33
+      },
+      {
+        "pos": 15,
+        "equipa": "Farense",
+        "pj": 34,
+        "v": 8,
+        "e": 8,
+        "d": 18,
+        "gm": 30,
+        "gs": 55,
+        "pts": 32
+      },
+      {
+        "pos": 16,
+        "equipa": "Estrela da Amadora",
+        "pj": 34,
+        "v": 7,
+        "e": 10,
+        "d": 17,
+        "gm": 28,
+        "gs": 54,
+        "pts": 31
+      },
+      {
+        "pos": 17,
+        "equipa": "Vizela",
+        "pj": 34,
+        "v": 6,
+        "e": 9,
+        "d": 19,
+        "gm": 26,
+        "gs": 60,
+        "pts": 27
+      },
+      {
+        "pos": 18,
+        "equipa": "Estoril Praia",
+        "pj": 34,
+        "v": 5,
+        "e": 7,
+        "d": 22,
+        "gm": 24,
+        "gs": 67,
+        "pts": 22
+      }
+    ],
+
+    "marcadores": [
+      { "jogador": "Viktor Gyökeres", "equipa": "Sporting CP", "golos": 32 },
+      { "jogador": "Taremi", "equipa": "FC Porto", "golos": 21 },
+      { "jogador": "Di María", "equipa": "Benfica", "golos": 18 },
+      { "jogador": "João Mário", "equipa": "Benfica", "golos": 15 },
+      { "jogador": "Banza", "equipa": "SC Braga", "golos": 14 },
+      { "jogador": "Gyökeres", "equipa": "Sporting CP", "golos": 14 },
+      { "jogador": "Pedro Gonçalves", "equipa": "Sporting CP", "golos": 12 },
+      { "jogador": "Evanilson", "equipa": "FC Porto", "golos": 11 },
+      { "jogador": "Ricardo Horta", "equipa": "SC Braga", "golos": 10 },
+      { "jogador": "Rafa", "equipa": "Benfica", "golos": 9 }
+    ],
+
+    "assistencias": [
+      {
+        "jogador": "Pedro Gonçalves",
+        "equipa": "Sporting CP",
+        "assistencias": 18
+      },
+      { "jogador": "Galeno", "equipa": "FC Porto", "assistencias": 14 },
+      { "jogador": "Rafa", "equipa": "Benfica", "assistencias": 13 },
+      { "jogador": "Morita", "equipa": "Sporting CP", "assistencias": 11 },
+      { "jogador": "Ricardo Horta", "equipa": "SC Braga", "assistencias": 10 },
+      { "jogador": "Trincão", "equipa": "Sporting CP", "assistencias": 9 },
+      { "jogador": "Pepê", "equipa": "FC Porto", "assistencias": 8 },
+      { "jogador": "Otávio", "equipa": "FC Porto", "assistencias": 7 },
+      { "jogador": "João Neves", "equipa": "Benfica", "assistencias": 6 },
+      { "jogador": "Fran Navarro", "equipa": "Gil Vicente", "assistencias": 5 }
+    ]
+  },
+
+  {
+    "id": 301,
+    "liga": "Premier League",
+    "pais": "Inglaterra",
+    "epoca": "2025/26",
+    "classificacao": [
+      {
+        "pos": 1,
+        "equipa": "Manchester City",
+        "logo": null,
+        "pj": 38,
+        "v": 30,
+        "e": 5,
+        "d": 3,
+        "gm": 95,
+        "gs": 30,
+        "pts": 95
+      },
+      {
+        "pos": 2,
+        "equipa": "Arsenal",
+        "logo": null,
+        "pj": 38,
+        "v": 27,
+        "e": 6,
+        "d": 5,
+        "gm": 82,
+        "gs": 32,
+        "pts": 87
+      },
+      {
+        "pos": 3,
+        "equipa": "Liverpool",
+        "logo": null,
+        "pj": 38,
+        "v": 25,
+        "e": 7,
+        "d": 6,
+        "gm": 78,
+        "gs": 35,
+        "pts": 82
+      },
+      {
+        "pos": 4,
+        "equipa": "Tottenham",
+        "logo": null,
+        "pj": 38,
+        "v": 22,
+        "e": 8,
+        "d": 8,
+        "gm": 71,
+        "gs": 40,
+        "pts": 74
+      },
+      {
+        "pos": 5,
+        "equipa": "Newcastle",
+        "logo": null,
+        "pj": 38,
+        "v": 19,
+        "e": 9,
+        "d": 10,
+        "gm": 65,
+        "gs": 44,
+        "pts": 66
+      },
+      {
+        "pos": 6,
+        "equipa": "Manchester United",
+        "logo": null,
+        "pj": 38,
+        "v": 18,
+        "e": 9,
+        "d": 11,
+        "gm": 60,
+        "gs": 48,
+        "pts": 63
+      },
+      {
+        "pos": 7,
+        "equipa": "Chelsea",
+        "logo": null,
+        "pj": 38,
+        "v": 17,
+        "e": 10,
+        "d": 11,
+        "gm": 58,
+        "gs": 46,
+        "pts": 61
+      },
+      {
+        "pos": 8,
+        "equipa": "Aston Villa",
+        "logo": null,
+        "pj": 38,
+        "v": 16,
+        "e": 10,
+        "d": 12,
+        "gm": 55,
+        "gs": 48,
+        "pts": 58
+      },
+      {
+        "pos": 9,
+        "equipa": "Brighton",
+        "logo": null,
+        "pj": 38,
+        "v": 14,
+        "e": 11,
+        "d": 13,
+        "gm": 52,
+        "gs": 50,
+        "pts": 53
+      },
+      {
+        "pos": 10,
+        "equipa": "West Ham",
+        "logo": null,
+        "pj": 38,
+        "v": 13,
+        "e": 11,
+        "d": 14,
+        "gm": 49,
+        "gs": 53,
+        "pts": 50
+      }
+    ]
+  },
+
+  {
+    "id": 401,
+    "liga": "Serie A",
+    "pais": "Itália",
+    "epoca": "2025/26",
+    "classificacao": [
+      {
+        "pos": 1,
+        "equipa": "Inter",
+        "logo": null,
+        "pj": 38,
+        "v": 28,
+        "e": 7,
+        "d": 3,
+        "gm": 80,
+        "gs": 25,
+        "pts": 91
+      },
+      {
+        "pos": 2,
+        "equipa": "Milan",
+        "logo": null,
+        "pj": 38,
+        "v": 24,
+        "e": 8,
+        "d": 6,
+        "gm": 70,
+        "gs": 32,
+        "pts": 80
+      },
+      {
+        "pos": 3,
+        "equipa": "Juventus",
+        "logo": null,
+        "pj": 38,
+        "v": 22,
+        "e": 10,
+        "d": 6,
+        "gm": 62,
+        "gs": 30,
+        "pts": 76
+      },
+      {
+        "pos": 4,
+        "equipa": "Napoli",
+        "logo": null,
+        "pj": 38,
+        "v": 20,
+        "e": 9,
+        "d": 9,
+        "gm": 66,
+        "gs": 38,
+        "pts": 69
+      },
+      {
+        "pos": 5,
+        "equipa": "Roma",
+        "logo": null,
+        "pj": 38,
+        "v": 18,
+        "e": 10,
+        "d": 10,
+        "gm": 57,
+        "gs": 43,
+        "pts": 64
+      },
+      {
+        "pos": 6,
+        "equipa": "Lazio",
+        "logo": null,
+        "pj": 38,
+        "v": 17,
+        "e": 10,
+        "d": 11,
+        "gm": 52,
+        "gs": 41,
+        "pts": 61
+      },
+      {
+        "pos": 7,
+        "equipa": "Atalanta",
+        "logo": null,
+        "pj": 38,
+        "v": 16,
+        "e": 11,
+        "d": 11,
+        "gm": 55,
+        "gs": 47,
+        "pts": 59
+      },
+      {
+        "pos": 8,
+        "equipa": "Fiorentina",
+        "logo": null,
+        "pj": 38,
+        "v": 15,
+        "e": 10,
+        "d": 13,
+        "gm": 50,
+        "gs": 46,
+        "pts": 55
+      },
+      {
+        "pos": 9,
+        "equipa": "Torino",
+        "logo": null,
+        "pj": 38,
+        "v": 13,
+        "e": 12,
+        "d": 13,
+        "gm": 40,
+        "gs": 44,
+        "pts": 51
+      },
+      {
+        "pos": 10,
+        "equipa": "Bologna",
+        "logo": null,
+        "pj": 38,
+        "v": 12,
+        "e": 13,
+        "d": 13,
+        "gm": 38,
+        "gs": 42,
+        "pts": 49
+      }
+    ]
+  },
+
+  {
+    "id": 501,
+    "liga": "La Liga",
+    "pais": "Espanha",
+    "epoca": "2025/26",
+    "classificacao": [
+      {
+        "pos": 1,
+        "equipa": "Real Madrid",
+        "logo": null,
+        "pj": 38,
+        "v": 27,
+        "e": 8,
+        "d": 3,
+        "gm": 78,
+        "gs": 26,
+        "pts": 89
+      },
+      {
+        "pos": 2,
+        "equipa": "Barcelona",
+        "logo": null,
+        "pj": 38,
+        "v": 25,
+        "e": 7,
+        "d": 6,
+        "gm": 77,
+        "gs": 34,
+        "pts": 82
+      },
+      {
+        "pos": 3,
+        "equipa": "Atlético Madrid",
+        "logo": null,
+        "pj": 38,
+        "v": 23,
+        "e": 9,
+        "d": 6,
+        "gm": 69,
+        "gs": 32,
+        "pts": 78
+      },
+      {
+        "pos": 4,
+        "equipa": "Real Sociedad",
+        "logo": null,
+        "pj": 38,
+        "v": 20,
+        "e": 10,
+        "d": 8,
+        "gm": 56,
+        "gs": 35,
+        "pts": 70
+      },
+      {
+        "pos": 5,
+        "equipa": "Villarreal",
+        "logo": null,
+        "pj": 38,
+        "v": 18,
+        "e": 9,
+        "d": 11,
+        "gm": 55,
+        "gs": 44,
+        "pts": 63
+      },
+      {
+        "pos": 6,
+        "equipa": "Real Betis",
+        "logo": null,
+        "pj": 38,
+        "v": 16,
+        "e": 11,
+        "d": 11,
+        "gm": 51,
+        "gs": 45,
+        "pts": 59
+      },
+      {
+        "pos": 7,
+        "equipa": "Athletic Bilbao",
+        "logo": null,
+        "pj": 38,
+        "v": 15,
+        "e": 11,
+        "d": 12,
+        "gm": 47,
+        "gs": 44,
+        "pts": 56
+      },
+      {
+        "pos": 8,
+        "equipa": "Sevilla",
+        "logo": null,
+        "pj": 38,
+        "v": 14,
+        "e": 11,
+        "d": 13,
+        "gm": 46,
+        "gs": 45,
+        "pts": 53
+      },
+      {
+        "pos": 9,
+        "equipa": "Valencia",
+        "logo": null,
+        "pj": 38,
+        "v": 13,
+        "e": 12,
+        "d": 13,
+        "gm": 42,
+        "gs": 46,
+        "pts": 51
+      },
+      {
+        "pos": 10,
+        "equipa": "Osasuna",
+        "logo": null,
+        "pj": 38,
+        "v": 12,
+        "e": 12,
+        "d": 14,
+        "gm": 38,
+        "gs": 45,
+        "pts": 48
+      }
+    ]
+  }
+]

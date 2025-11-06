@@ -1,0 +1,202 @@
+[
+  {
+    "jogoId": 1,
+    "dataHoraTexto": "23.05.2026 18:00",
+    "estado": "TERMINADO",
+    "partes": [
+      {
+        "nome": "1ª PARTE",
+        "resultadoParcial": "2-0",
+        "eventos": [
+          "12' ⚽ 1-0 Rafa (assist. Di María)",
+          "27' ⚽ 2-0 Di María (penálti)"
+        ]
+      },
+      {
+        "nome": "2ª PARTE",
+        "resultadoParcial": "1-1",
+        "eventos": [
+          "61' ⚽ 3-0 João Mário",
+          "74' ⚽ 3-1 Taremi (assist. Galeno)",
+          "88' 🟨 Otamendi",
+          "90'+2 🟨 Pepe"
+        ]
+      }
+    ],
+    "stats": {
+      "xgCasa": 2.1,
+      "xgFora": 1.3,
+      "posseCasa": 55,
+      "posseFora": 45,
+      "rematesCasa": 15,
+      "rematesFora": 11
+    },
+    "infoJogo": {
+      "canalTv": "BTV / Sport TV1",
+      "arbitro": "Artur Soares Dias (Por)",
+      "local": "Estádio da Luz (Lisboa)",
+      "capacidade": 64000,
+      "espectadores": 61500
+    }
+  },
+  {
+    "jogoId": 2,
+    "dataHoraTexto": "23.05.2026 20:30",
+    "estado": "TERMINADO",
+    "partes": [
+      {
+        "nome": "1ª PARTE",
+        "resultadoParcial": "0-0",
+        "eventos": [
+          "18' 🟨 Morita",
+          "32' 🟨 Niakaté"
+        ]
+      },
+      {
+        "nome": "2ª PARTE",
+        "resultadoParcial": "1-0",
+        "eventos": [
+          "56' ⚽ 1-0 Gyökeres (assist. Pedro Gonçalves)",
+          "70' 🔁 Paulinho entra, Gyökeres sai",
+          "82' 🟨 Horta R.",
+          "90'+3 🟨 Coates"
+        ]
+      }
+    ],
+    "stats": {
+      "xgCasa": 1.8,
+      "xgFora": 0.7,
+      "posseCasa": 60,
+      "posseFora": 40,
+      "rematesCasa": 14,
+      "rematesFora": 7
+    },
+    "infoJogo": {
+      "canalTv": "Sport TV1",
+      "arbitro": "Fábio Veríssimo (Por)",
+      "local": "Estádio José Alvalade (Lisboa)",
+      "capacidade": 50095,
+      "espectadores": 48000
+    }
+  },
+  {
+    "jogoId": 3,
+    "dataHoraTexto": "23.05.2026 17:30",
+    "estado": "TERMINADO",
+    "partes": [
+      {
+        "nome": "1ª PARTE",
+        "resultadoParcial": "1-1",
+        "eventos": [
+          "10' ⚽ 1-0 Haaland (assist. De Bruyne)",
+          "33' ⚽ 1-1 Salah (penálti)"
+        ]
+      },
+      {
+        "nome": "2ª PARTE",
+        "resultadoParcial": "1-1",
+        "eventos": [
+          "52' ⚽ 2-1 Foden",
+          "78' ⚽ 2-2 Darwin Núñez (assist. Alexander-Arnold)",
+          "85' 🟨 Rodri",
+          "90'+1 🟨 Van Dijk"
+        ]
+      }
+    ],
+    "stats": {
+      "xgCasa": 2.4,
+      "xgFora": 1.9,
+      "posseCasa": 58,
+      "posseFora": 42,
+      "rematesCasa": 18,
+      "rematesFora": 13
+    },
+    "infoJogo": {
+      "canalTv": "Sky Sports",
+      "arbitro": "Michael Oliver (Eng)",
+      "local": "Etihad Stadium (Manchester)",
+      "capacidade": 55000,
+      "espectadores": 54120
+    }
+  },
+  {
+    "jogoId": 4,
+    "dataHoraTexto": "23.05.2026 21:00",
+    "estado": "TERMINADO",
+    "partes": [
+      {
+        "nome": "1ª PARTE",
+        "resultadoParcial": "2-1",
+        "eventos": [
+          "8' ⚽ 1-0 Vinícius Jr.",
+          "19' ⚽ 2-0 Bellingham",
+          "37' ⚽ 2-1 Lewandowski"
+        ]
+      },
+      {
+        "nome": "2ª PARTE",
+        "resultadoParcial": "1-1",
+        "eventos": [
+          "60' 🟨 Camavinga",
+          "68' ⚽ 3-1 Rodrygo",
+          "82' ⚽ 3-2 Yamal",
+          "90'+2 🟨 Araújo"
+        ]
+      }
+    ],
+    "stats": {
+      "xgCasa": 2.7,
+      "xgFora": 1.8,
+      "posseCasa": 52,
+      "posseFora": 48,
+      "rematesCasa": 16,
+      "rematesFora": 12
+    },
+    "infoJogo": {
+      "canalTv": "LaLiga TV",
+      "arbitro": "Mateu Lahoz (Esp)",
+      "local": "Santiago Bernabéu (Madrid)",
+      "capacidade": 81044,
+      "espectadores": 80600
+    }
+  },
+  {
+    "jogoId": 5,
+    "dataHoraTexto": "23.05.2026 19:45",
+    "estado": "TERMINADO",
+    "partes": [
+      {
+        "nome": "1ª PARTE",
+        "resultadoParcial": "1-0",
+        "eventos": [
+          "22' ⚽ 1-0 Leão (assist. Theo Hernández)"
+        ]
+      },
+      {
+        "nome": "2ª PARTE",
+        "resultadoParcial": "1-1",
+        "eventos": [
+          "55' ⚽ 2-0 Giroud",
+          "71' ⚽ 2-1 Lautaro Martínez",
+          "84' 🟨 Tonali",
+          "89' 🟨 Barella"
+        ]
+      }
+    ],
+    "stats": {
+      "xgCasa": 1.9,
+      "xgFora": 1.1,
+      "posseCasa": 51,
+      "posseFora": 49,
+      "rematesCasa": 13,
+      "rematesFora": 10
+    },
+    "infoJogo": {
+      "canalTv": "DAZN",
+      "arbitro": "Daniele Orsato (Ita)",
+      "local": "San Siro (Milão)",
+      "capacidade": 80018,
+      "espectadores": 77500
+    }
+  }
+]

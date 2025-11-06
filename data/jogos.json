@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "liga": "Liga Portugal",
+    "data": "2026-05-23",
+    "estadio": "Estádio da Luz",
+    "equipaCasa": "Benfica",
+    "equipaFora": "FC Porto",
+    "golosCasa": 3,
+    "golosFora": 1
+  },
+  {
+    "id": 2,
+    "liga": "Liga Portugal",
+    "data": "2026-05-23",
+    "estadio": "Estádio José Alvalade",
+    "equipaCasa": "Sporting CP",
+    "equipaFora": "SC Braga",
+    "golosCasa": 1,
+    "golosFora": 0
+  },
+  {
+    "id": 3,
+    "liga": "Premier League",
+    "data": "2026-05-23",
+    "estadio": "Etihad Stadium",
+    "equipaCasa": "Manchester City",
+    "equipaFora": "Liverpool",
+    "golosCasa": 2,
+    "golosFora": 2
+  },
+  {
+    "id": 4,
+    "liga": "La Liga",
+    "data": "2026-05-23",
+    "estadio": "Santiago Bernabéu",
+    "equipaCasa": "Real Madrid",
+    "equipaFora": "Barcelona",
+    "golosCasa": 3,
+    "golosFora": 2
+  },
+  {
+    "id": 5,
+    "liga": "Serie A",
+    "data": "2026-05-23",
+    "estadio": "San Siro",
+    "equipaCasa": "AC Milan",
+    "equipaFora": "Inter",
+    "golosCasa": 2,
+    "golosFora": 1
+  }
+]
