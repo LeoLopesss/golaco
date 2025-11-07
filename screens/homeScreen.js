@@ -4,13 +4,7 @@
 // navega para o ecrã NoticiaScreen e mostra o conteúdo completo.
 
 import React from "react";
-import {
-  View,
-  Text,
-  FlatList,
-  Image,
-  TouchableOpacity,
-} from "react-native";
+import { View, Text, FlatList, Image, TouchableOpacity,} from "react-native";
 
 // Estilos (ficheiro separado, como o stor pediu)
 import styles from "./estilosScreens/estilosHome";

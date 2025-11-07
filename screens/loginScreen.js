@@ -9,7 +9,7 @@ import {
   TextInput,
   Alert,
   KeyboardAvoidingView,
-  Platform,               // ⚠️ IMPORTA Platform AQUI
+  Platform,               
   ScrollView,
   TouchableWithoutFeedback,
   Keyboard,
@@ -17,6 +17,7 @@ import {
 
 // Estilos
 import styles from "./estilosScreens/estiloslogin";
+
 
 // Utilizadores de teste (JSON local)
 import USERS from "../data/users.json";

@@ -1,4 +1,3 @@
-// theme.js
 // Constantes comuns de estilo para manter consistência na app
 
 export const COLORS = {
@@ -7,7 +6,7 @@ export const COLORS = {
   textMuted: "#666666",
   border: "#eeeeee",
   card: "#fafafa",
-  primary: "#0057b7",
+  primary: "#086835ff",
   subtle: "#f6f8fa",
 };
 

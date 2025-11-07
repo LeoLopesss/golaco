@@ -1,5 +1,5 @@
 // App.js
-// Golasso — Tabs no TOPO + Ícones (Ionicons) + SafeArea apenas nas Tabs
+// Golaço — Tabs no TOPO + Ícones (Ionicons) + SafeArea apenas nas Tabs
 // -> As subpáginas do Stack (InfoJogo, Classificacao, Noticia) ficam sem espaço extra no topo
 //    porque já têm o header próprio, gerido pelo Stack Navigator.
 
@@ -16,10 +16,10 @@ import { SafeAreaView } from "react-native-safe-area-context";
 // Ionicons: conjunto de ícones fornecido pelo Expo (casinha, bola, roda dentada, etc.)
 import { Ionicons } from "@expo/vector-icons";
 
-// ------------------------------------------------------
+
 // Importação das screens (ecrãs) da aplicação
 // Cada um destes ficheiros representa um "ecrã" diferente
-// ------------------------------------------------------
+
 import LoginScreen from "./screens/loginScreen";
 import HomeScreen from "./screens/homeScreen";
 import JogosScreen from "./screens/jogosScreen";
@@ -29,18 +29,18 @@ import ClassificacaoScreen from "./screens/classificacaoScreen";
 import SettingsScreen from "./screens/settingsScreen";
 import NoticiasScreen from "./screens/noticiasScreen";
 
-// ------------------------------------------------------
+
 // Criação dos navegadores
 // Stack  -> navegação em "pilha" (push/pop),  páginas empilhadas
 // TopTabs -> tabs no topo, tipo separadores (Home, Jogos, Ligas, Definições)
-// ------------------------------------------------------
+
 const Stack = createNativeStackNavigator();
 const TopTabs = createMaterialTopTabNavigator();
 
-// ------------------------------------------------------
+
 // Componente principal da aplicação
 // É o primeiro componente que é renderizado quando a app arranca.
-// ------------------------------------------------------
+
 export default function App() {
   // Estado simples que controla se o utilizador está ou não autenticado.
   // false -> mostra o ecrã de Login
@@ -50,7 +50,7 @@ export default function App() {
   // ----------------------------------------------------
   // SettingsTab
   // ----------------------------------------------------
-  // Este "wrapper" é um componente pequeno que serve para
+  // É um componente que serve para
   // injetar a função onLogout dentro do SettingsScreen.
   //
   // O App é quem sabe como fazer logout (setIsLogged(false)),
@@ -173,7 +173,7 @@ export default function App() {
             options={{ headerShown: false }} // esconde o header por cima do ecrã de login
           >
             {(props) => (
-              // Renderização via função, para podermos passar props extra
+              // Renderização via função, para  passar props extra
               <LoginScreen
                 {...props}                  // props normais de navegação
                 onLogin={() => setIsLogged(true)} // função que o LoginScreen vai chamar quando o login estiver OK

@@ -14,44 +14,31 @@ import { ScrollView, View, Text, Image } from "react-native";
 import styles from "./estilosScreens/estilosNoticias";
 
 
-// ----------------------------------------------------------------------
+
 //  MAPA DE IMAGENS
-// ----------------------------------------------------------------------
+
 // Mesmo princípio usado no HomeScreen.
 // A string que vem do JSON (ex: "sporting_campeao") é convertida
 // para o ficheiro local correto.
-// ----------------------------------------------------------------------
-
 const IMAGENS_NOTICIAS = {
   sporting_campeao: require("../assets/noticias/festa_sporting.jpg"),
   alverca_europa_conference: require("../assets/noticias/alverca.jpg"),};
 
-
-
-
-// ----------------------------------------------------------------------
 // Componente principal: NoticiaScreen
-// ----------------------------------------------------------------------
 // Este ecrã é acedido a partir do HomeScreen via:
-//
 // navigation.navigate("Noticia", { noticia: item })
-//
 // O parâmetro `{ noticia: item }` contém todos os dados da notícia
 // selecionada (título, descrição, data, imagem, conteúdo, etc.)
-// ----------------------------------------------------------------------
+
 export default function NoticiaScreen({ route }) {
 
-  // ----------------------------------------------------------
-  // 📦 Extrai o parâmetro 'noticia' do objeto route.params
-  // ----------------------------------------------------------
+  //  Extrai o parâmetro 'noticia' do objeto route.params
   // A prop 'route' é automaticamente fornecida pelo React Navigation
   // e contém os parâmetros enviados no navigate().
-  //
   // Exemplo prático:
   //    navigation.navigate("Noticia", { noticia: item })
-  //
   // Aqui, o 'item' é recebido e guardado em route.params.noticia.
-  // ----------------------------------------------------------
+
   const { noticia } = route.params;// É o objeto que extrai todos os parâmetros enviados pelo ecrã anterior (HomeScreen).
                                     //Ou seja, é o objeto notícia completo selecionado pelo utilizador.
 

@@ -67,10 +67,10 @@ export default function InfoJogoScreen({ route }) {
       </View>
 
       {/*  PARTES / EVENTOS (ex: 1ª parte, 2ª parte) */}
-      {partes.length > 0 && (
+      {partes.length > 0 && (  //Isto é uma condição visual — o bloco só aparece se o array partes tiver dados
         <View style={styles.caixa}>
-          {partes.map((parte, idx) => (
-            <View key={idx} style={styles.parteBloco}>
+          {partes.map((parte, idx) => (//.map() percorre o array partes e cria um bloco por cada uma
+            <View key={idx} style={styles.parteBloco}> {/*key={idx} serve para identificar cada item na lista (vai buscar os dados pelo id).*/}
               {/* Cabeçalho da parte */}
               <View style={styles.parteHeader}>
                 <Text style={styles.parteTitulo}>{parte.nome}</Text>
@@ -80,7 +80,7 @@ export default function InfoJogoScreen({ route }) {
               </View>
 
               {/* Lista de eventos dessa parte */}
-              {parte.eventos.map((linha, i) => (
+              {parte.eventos.map((linha, i) => (//Percorre o array eventos e mostra cada linha do que aconteceu
                 <Text key={i} style={styles.parteEvento}>
                   {linha}
                 </Text>
@@ -91,7 +91,7 @@ export default function InfoJogoScreen({ route }) {
       )}
 
       {/* ESTATÍSTICAS (xG, posse, remates...) */}
-      {stats && (
+      {stats && ( //condcional visual — só aparece se houver stats
         <View style={styles.caixa}>
           <Text style={styles.caixaTitulo}>Estatísticas</Text>
 
@@ -99,23 +99,23 @@ export default function InfoJogoScreen({ route }) {
           <View style={styles.statLinha}>
             <Text style={styles.statValor}>{stats.xgCasa ?? "-"}</Text>
             <View style={styles.statBarWrapper}>
-              <View style={[styles.statBarCasa, { flex: (stats.xgCasa || 0.01) }]} />
-              <View style={[styles.statBarFora, { flex: (stats.xgFora || 0.01) }]} />
+              <View style={[styles.statBarCasa, { flex: (stats.xgCasa || 0.01) }]} /> {/*barra dos golos esperados (casa)*/}
+              <View style={[styles.statBarFora, { flex: (stats.xgFora || 0.01) }]} /> {/*O || 0.01 impede que o tamanho da barra seja zero (senão desaparecia).*/}
             </View>
-            <Text style={styles.statValor}>{stats.xgFora ?? "-"}</Text>
+            <Text style={styles.statValor}>{stats.xgFora ?? "-"}</Text> {/*O ?? "-" serve para mostrar um traço se o valor for undefined.*/}
           </View>
-          <Text style={styles.statLabel}>Golos Esperados (xG)</Text>
+          <Text style={styles.statLabel}>Golos Esperados (xG)</Text> {/*isto é a etiqueta que aparece abaixo da barra*/}
 
           {/* Posse de bola */}
           <View style={styles.statLinha}>
             <Text style={styles.statValor}>{stats.posseCasa ?? "-"}</Text>
             <View style={styles.statBarWrapper}>
               <View style={[styles.statBarCasa, { flex: (stats.posseCasa || 0.01) }]} />
-              <View style={[styles.statBarFora, { flex: (stats.posseFora || 0.01) }]} />
+              <View style={[styles.statBarFora, { flex: (stats.posseFora || 0.01) }]} /> {/*O || 0.01 impede que o tamanho da barra seja zero (senão desaparecia).*/}
             </View>
-            <Text style={styles.statValor}>{stats.posseFora ?? "-"}</Text>
+            <Text style={styles.statValor}>{stats.posseFora ?? "-"}</Text>  {/*O ?? "-" serve para mostrar um traço se o valor for undefined.*/}
           </View>
-          <Text style={styles.statLabel}>Posse de bola (%)</Text>
+          <Text style={styles.statLabel}>Posse de bola (%)</Text> {/*isto é a etiqueta que aparece abaixo da barra*/}
 
           {/* Remates */}
           <View style={styles.statLinha}>
@@ -131,7 +131,7 @@ export default function InfoJogoScreen({ route }) {
       )}
 
       {/* INFORMAÇÕES DO JOGO (árbitro, local, TV, etc.) */}
-      {info && (
+      {info && ( 
         <View style={styles.caixa}>
           <Text style={styles.caixaTitulo}>Informação do jogo</Text>
 
